@@ -1,5 +1,5 @@
 /* QG Invois: service worker. Tukar VERSION setiap kali index.html dikemas kini. */
-const VERSION = 'qg-invois-v14-1';
+const VERSION = 'qg-invois-v15-1';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
